@@ -10,4 +10,4 @@
 Sistem Informasi dan Pengaduan Kecamatan adalah Web app yang 
 
 ### Preview
-![App Screenshot](./docs/preview.png)
+<!-- ![App Screenshot](./docs/preview.png) -->
